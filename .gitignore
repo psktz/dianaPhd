@@ -1,0 +1,15 @@
+# Virtual environment
+venv/
+
+# Datasets
+datasets/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
